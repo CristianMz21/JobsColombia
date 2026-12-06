@@ -57,6 +57,15 @@ SEARCH_TERMS: Final[list[str]] = [
     "Desarrollador C#",
     ".NET Developer",
     "C# Backend",
+    # Frontend & JavaScript / TypeScript
+    "Desarrollador React",
+    "React Developer",
+    "Desarrollador Frontend",
+    "Desarrollador TypeScript",
+    "Node.js Developer",
+    # Fullstack
+    "Desarrollador Fullstack",
+    "Full Stack Developer",
 ]
 
 JOB_BOARDS: Final[list[str]] = [
